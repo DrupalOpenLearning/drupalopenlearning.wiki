@@ -6,7 +6,7 @@
 
 #### Who 
 - Adviser / Mentor - TBD
-- Apprentice / Intern  - Daniel Rose
+- Apprentice / Intern  - TBD
 - Budgeted time estimate – TBD
 
 ### Technical Project Manager
