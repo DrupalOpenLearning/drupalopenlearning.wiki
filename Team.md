@@ -3,9 +3,10 @@
 ### Technology Manager/SysAdmin
 #### Responsibilities
 - Setting up and managing ELMS on AWS
+- Updates and Maintains AWS instances
 
 #### Who 
-- Adviser / Mentor - TBD
+- Adviser / Mentor - Daniel Pickering (@ikit-claw) & David Fusco (@djfusco)
 - Apprentice / Intern  - TBD
 - Budgeted time estimate – TBD
 
@@ -16,7 +17,7 @@
 - Plan and schedule project deliverables, goals and milestones.
 
 #### Who 
-- Adviser / Mentor - TBD
+- Adviser / Mentor - Mark Milutinovic (@mmilutinovic1313)
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
@@ -28,7 +29,7 @@
 - Focus on sitewide concerns such as integration, scalability, performance, and security
 
 #### Who 
-- Adviser / Mentor - Bryan
+- Adviser / Mentor - Bryan Ollendyke (@btopro)
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
@@ -43,20 +44,3 @@
 - Adviser / Mentor  - TBD
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
-
-#### Who 
-- Adviser / Mentor - TBD
-- Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
-
-### Webmaster
-#### Responsibilities
-- Manages content and users
-
-#### Who 
-- Adviser / Mentor - TBD
-- Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
-
-
-
