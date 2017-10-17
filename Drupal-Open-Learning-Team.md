@@ -1,4 +1,9 @@
+## Operations
+We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/administration/issues/1
+
+
 ## Technology
+We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/drupalopenlearning/issues/2
 
 ### Technology Manager/SysAdmin
 #### Responsibilities
