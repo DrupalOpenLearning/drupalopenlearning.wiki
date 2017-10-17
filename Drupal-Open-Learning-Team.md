@@ -1,7 +1,11 @@
 ## Operations
 We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/administration/issues/1
 
-The following activities are necessary to keep both the program and associated website(s) operational and sustainable.
+The following activities are necessary to keep both the program and associated website(s) operational and sustainable. 
+
+**Budget/Funding sources**
+- Direct funding via Individual donations, Corporate sponsorships, and Grants
+- Project funds - TBD % of each project will be allocated as overhead
 
 ### Program Managers
 #### Responsibilities
@@ -14,7 +18,7 @@ The following activities are necessary to keep both the program and associated w
 #### Who 
 - Leads - Gus Austin (@gusaus), Daniel Pickering (@ikit-claw) 
 - Apprentice / Intern  - TBD
-- Budgeted time estimate – TBD
+- Budgeted time estimate – 20 hrs /wk
 
 ### Operations Coordinator 
 #### Responsibilities
@@ -41,8 +45,12 @@ The following activities are necessary to keep both the program and associated w
 - Budgeted time estimate – TBD
 
 
-## Technology
+## Technology Projects
 We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/drupalopenlearning/issues/2
+
+**Budget/Funding sources**
+- Cost should be estimated on a per project basis at a client rate.
+- Sponsors will have the option to fund the program and/or any particular project.
 
 ### Technical Project Manager
 #### Responsibilities
