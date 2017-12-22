@@ -1,37 +1,62 @@
 We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/drupalopenlearning/issues/2
 
-**Budget/Funding sources**
-- Cost should be estimated on a per project basis at a client rate.
-- Sponsors will have the option to fund the program and/or any particular project.
+## Program Team
+The following activities are necessary to keep both the program and associated Drupal Open Learning branding website(s) operational and sustainable. The program team is in charge of leading the direction of Drupal Open Learning, recruiting sponsors, and assisting specialty project teams on a high level.
 
-### Technical Project Manager
-#### Responsibilities
-- Define resources and schedule for project implementation.
-- Define requirements and plan project lifecycle deployment.
-- Plan and schedule project deliverables, goals and milestones.
+#### Program Managers
 
-#### Who 
-- Adviser / Mentor - Mark Milutinovic (@mmilutinovic1313)
-- Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
+* Responsibilities
+    * Manages existing programs, directs development work, builds relationships, coordinates effort
+    * Outreach to potential projects, community initiatives, and contributors
+    * Blog posts, newsletters, and other promotional activities
+    * Manages social media account of Open Ulmus.
+    * Internal documentation and process docs
+    * Plan and schedule project deliverables, goals and milestones.
+    * Identify and eliminate blockers for other roles within the group.
+* Who - **Mark Milutinovic (@mmilutinovic1313), Charles Leverington (@cleverington), Gus Austin (@gusaus)** 
+* Budgeted time estimate – 40 hrs /month
 
-### Technical Lead / Site Architect
-#### Responsibilities
-- Establish the high-level development strategy through module selection and configuration.
-- Focus on sitewide concerns such as integration, scalability, performance, and security.
+### Platform Team
 
-#### Who 
-- Adviser / Mentor - Bryan Ollendyke (@btopro)
-- Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
+The Platform Team is responsible for developing and maintaining our Open Ulmus based platform. This team builds out the core functionality of courses built within Open Ulmus and assists the Specialty Project Teams in getting their systems up and running. This team’s primary goal is to provide technical advice for both the Program Team and the Specialty Project Teams.  
 
-### Site Builder
-#### Responsibilities
-- Configures Modules, Content Types, and Views.
-- Defines User Roles and Permissions.
-- In charge of Navigation, Menus, Taxonomy; Actions and Workflows.
+#### System Administrator
 
-#### Who 
-- Adviser / Mentor  - TBD
-- Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
+* Responsibilities
+    * Setting up and managing Open Ulmus on AWS.
+    * Updates and Maintains AWS instances.
+    * Monitors for Security Updates.
+* Who - **David Fusco**
+* Budgeted time estimate -- 5 hours / month
+
+#### Technical Lead / Site Architect
+
+* Responsibilities
+    * Establish the high-level development strategy through module selection and configuration.
+    * Focus on platformwide concerns such as integration, scalability, performance, and security.
+* Who - **Bryan Ollendyke**
+* Budgeted time estimate -- 10 hours / month
+
+#### Themer / Designer 
+
+* Responsibilities
+    * Create custom theme and design
+* Who - **TBD**
+* Budgeted time estimate - 
+
+#### Global Instructional designer
+
+* Responsibilities
+    * Ensures there are meaningful objectives
+    * Ensures training plan builds knowledge in a logical way
+* Who - **Katrina Wehr (@kat-wehr)**
+* Budgeted time estimate --  5 hours / month
+
+#### Site Builder / Developer
+
+* Responsibilities
+    * Configures Modules, Content Types, and Views.
+    * Defines User Roles and Permissions.
+    * In charge of Navigation, Menus, Taxonomy; Actions and Workflows.
+* Who - **TBD**
+* Budgeted time estimate - TBD
